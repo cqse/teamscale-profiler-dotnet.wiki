@@ -23,7 +23,7 @@ The application development lead must provide the following information:
 
 Operations (DevOps) must perform the following tasks:
 
-* Installation of the profiler on the test machines (client and/or server, see TODO)
+* Installation of the profiler on the test machines (client and/or server, see [Installation](Installation))
 * Facilitating access to the traces and binaries. These can either be made available on the test machine via a shared folder or transferred to a network share after test.
 * For client applications: installation of an Heartbeat application and activation of the profiler. Setup of a time-based execution. This enables a regular, automatic check of whether a client machine is able to send trace data to Teamscale.
 
