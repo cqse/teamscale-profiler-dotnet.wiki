@@ -18,12 +18,12 @@ In the case of long running processes it must be taken into account that the rep
 
 Before installing the profiler, it must be determined whether the x32 or x64 variant must be used. This does not always correspond to the installed operating system, but to the mode your application is executed in. Notably, if the application is started in 32bit mode on a 64bit machine, the 32bit version of the profiler must be used. In order to find out which profiler is the correct one for your application, you may use the “System Information” program that ships with Windows and look for “system type”.
 
-TODO Image
+[[/static/bitness-system.png]]
 
 * *x86-based PC* --> use Profiler32.dll
 * *x64-based PC* --> check the Task Manager for your application's process. If your application runs in IIS, look for the IIS user mode worker process `w3wp.exe`.
 
-TODO Image
+[[/static/bitness-application.png]]
 
 * Entry shows *32 --> use Profiler32.dll
 * Entry does not show *32 --> use Profiler64.dll
