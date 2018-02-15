@@ -1,9 +1,9 @@
-1. [Getting Started](Home.md)
-2. [Installation](Installation.md)
-3. [Configuration](Configuration.md)
+1. [Getting Started](Home)
+2. [Installation](Installation)
+3. [Configuration](Configuration)
 4. Guides
-   1. [Troubleshooting](Guide-Troubleshooting.md)
-   2. [Build Process](Guide-Build.md)
-   3. [ Setup Steps by Team Responsibilities](Guide-Setup-ByTeam.md)
-   4. [Client Heartbeat](Guide-Heartbeat.md)
+   1. [Troubleshooting](Guide-Troubleshooting)
+   2. [Build Process](Guide-Build)
+   3. [ Setup Steps by Team Responsibilities](Guide-Setup-ByTeam)
+   4. [Client Heartbeat](Guide-Heartbeat)
 
