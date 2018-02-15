@@ -1,6 +1,4 @@
-# Teamscale .NET Profiler Documentation
-
-## Introduction
+# Teamscale .NET Profiler
 
 Test Gap analysis is a tool, which brings more transparency to the testing process. To this end, changes within an application are identified and matched against information about test execution. From a technical perspective, this requires two types of information: 
 
