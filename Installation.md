@@ -73,6 +73,8 @@ As an alternative, the environment variables may be attached to the windows serv
 `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\[ServiceName]\Environment`
 and setting the variables there. For IIS, the interesting services are `W3SVC` and `IISADMIN`.
 
+In any case, when running inside IIS, the trace file will contain an additional line in the top section reporting the application pool ID as `IIS AppPool: [Your App Pool ID]`. This can be used to distinguish traces from different application pools running with the same environment variables, i.e. storing their traces in the same directory.
+
 IIS must be restarted after setting the environment variables in order for them to have any effect (e.g. by running iisreset in an administrator command prompt). On more recent IIS versions (tested with IIS 7), if you set the variables for the app pool account and not the service, recycling the application pool is enough and a full restart is not required.
 
 After restarting the IIS/recycling the pool and opening the application in a browser, a trace file should be created. As web applications are long running processes, it must be taken into account that the report file is written only after the process has ended, e.g. after stopping IIS, after stopping the profiled web site, or after recycling the application pool (cf. Section “When will the Report File be Written” TODO). In these cases, it must be ensured that the application is stopped and restarted in regular intervals. In the case of IIS, we suggest to adjust the configuration to automatically recycle the application pool every night.
@@ -85,4 +87,3 @@ To deploy the profiler to the Azure cloud, enable the FTP account. Store the pro
 Also create a new directory to write the traces to, e.g. `D:\home\site\repository\traces\`
 
 To set the environment variables in Azure, go to the application settings and add them as new application settings entries.
-
